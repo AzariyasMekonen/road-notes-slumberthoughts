@@ -1,0 +1,73 @@
+{
+  "site": {
+    "name": "Road Notes — slumberthoughts",
+    "tagline": "Notes from wherever the road goes.",
+    "author_name": "slumberthoughts",
+    "author_handle": "slumberthoughts",
+    "author_avatar": "f8c3k.jpg"
+  },
+  "home_order": [
+    "m81qe",
+    "z90bh",
+    "p7f3a",
+    "t4w6c",
+    "k29xd"
+  ],
+  "posts": [
+    {
+      "slug": "p7f3a",
+      "card_title": "Arrival",
+      "page_title": "Day 1 — Arrival",
+      "day_spot": "title",
+      "day_label": "",
+      "image": "r7n3c.jpg",
+      "alt": "A trench and stone wall excavated straight down into red earth",
+      "caption": "",
+      "body": "Landed and went straight to the first stop. The whole place is carved down into the earth, not built up. Carved down, not built up. I kept looking for the roofline and it never came."
+    },
+    {
+      "slug": "k29xd",
+      "card_title": "Northward",
+      "page_title": "Northward",
+      "day_spot": "caption",
+      "day_label": "Day 2 · morning",
+      "image": "m9k2p.jpg",
+      "alt": "Weathered stone foundation walls in a dry highland plain under a clear blue sky",
+      "caption": "Day 2 · morning",
+      "body": "North now. Tallest thing in town is older than the town. Nobody here seems impressed, which only makes me more impressed."
+    },
+    {
+      "slug": "m81qe",
+      "card_title": "Stone & Wood",
+      "page_title": "Stone & Wood",
+      "day_spot": "sidebar",
+      "day_label": "Day 3",
+      "image": "v5h9d.jpg",
+      "alt": "Tall red eroded earth pillars and ridges lined with green scrub",
+      "caption": "",
+      "body": "South this time. Walls of stone holding up the hills, and wooden figures watching over the village. Walls of stone holding up the hills. Hard to tell what's art and what's engineering."
+    },
+    {
+      "slug": "t4w6c",
+      "card_title": "Above the City",
+      "page_title": "Above the City",
+      "day_spot": "stamp",
+      "day_label": "DAY 4",
+      "image": "t2x6b.jpg",
+      "alt": "An octagonal stone building and stone wall surrounded by tall green trees",
+      "caption": "",
+      "body": "Back to the capital for a night. Eucalyptus smell, cold air, the city below. Eucalyptus smell, cold air, the city below. Wrote nothing. Just stood there."
+    },
+    {
+      "slug": "z90bh",
+      "card_title": "The Last Postcard",
+      "page_title": "Day 5 — The Last Postcard",
+      "day_spot": "title",
+      "day_label": "",
+      "image": "q4w8v.jpg",
+      "alt": "A fast-moving muddy river cutting through dark volcanic rocks and green banks",
+      "caption": "",
+      "body": "Where the water falls, the road ends. I'm leaving the last postcard here. Whoever finds it will know what to do with it. I locked the last postcard with the places that got me here."
+    }
+  ]
+}

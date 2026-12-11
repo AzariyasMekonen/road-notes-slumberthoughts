@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>{{html_title}}</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body class="{{body_class}}">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a class="brand-avatar-link" href="/about/" aria-label="About {{author_name}}">
+          <img class="brand-avatar" src="/assets/images/{{author_avatar}}" alt="Profile portrait of a sleepy cartoon chicken" width="48" height="48">
+        </a>
+        <div class="brand-text">
+          <a class="brand-title" href="/">{{site_name}}</a>
+          <p class="brand-tagline">{{site_tagline}}</p>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/" {{nav_home_attr}}>Notes</a>
+        <a href="/about/" {{nav_about_attr}}>About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content">
+    {{content}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Road Notes &mdash; {{author_name}}</p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="photo-lightbox" aria-label="Enlarged photograph">
+    <div class="lightbox-frame">
+      <button type="button" class="lightbox-close" aria-label="Close photograph">&times;</button>
+      <img class="lightbox-img" src="" alt="">
+      <p class="lightbox-caption"></p>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,29 @@
+name: "Road Notes — slumberthoughts"
+author: "AdwaCTF"
+category: osint
+description: |-
+  A sysadmin left behind a quiet travel journal full of postcard snapshots and
+  half-told stories from five stops along the road.
+
+  Follow the trail, reconstruct the route, and uncover the postcard that was
+  never sent.
+
+  Flag format: `AdwaCTF{...}`
+value: 500
+type: container
+flags:
+  - "AdwaCTF{<dynamic_flag>}"
+tags:
+  - osint
+  - web
+  - crypto
+  - dynamic-flag
+  - isolated-docker
+image: "ghcr.io/azariyasmekonen/road-notes-slumberthoughts:latest"
+docker_image: "ghcr.io/azariyasmekonen/road-notes-slumberthoughts:latest"
+instance_type: "isolated-docker"
+connection_type: "http"
+internal_port: 8080
+connection_info: "http://{host}:{port}"
+state: visible
+version: "0.2"

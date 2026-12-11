@@ -1,0 +1,35 @@
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a class="back-link" href="/">&larr; Back to all notes</a>
+</nav>
+
+<article class="postcard postcard--detail">
+  <div class="postcard-header">
+    <h1 class="postcard-title">{{page_title}}</h1>
+    <div class="postcard-mark" aria-hidden="true">
+      <svg viewBox="0 0 64 48" width="56" height="42" fill="none" stroke="currentColor" stroke-width="1.5">
+        <rect x="2" y="2" width="60" height="44" rx="2" stroke-dasharray="3 2"/>
+        <path d="M10 34 L24 18 L34 28 L43 20 L54 34" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="46" cy="14" r="3.5"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="post-layout {{layout_class}}">
+    <div class="post-main">
+      <figure class="post-figure">
+        <button type="button" class="photo-trigger" data-lightbox-src="/assets/images/{{image}}" data-lightbox-alt="{{alt}}" data-lightbox-caption="{{caption}}">
+          <img src="/assets/images/{{image}}" alt="{{alt}}" class="post-photo">
+        </button>
+        {{caption_block}}
+      </figure>
+
+      <div class="post-body">
+        <p>{{body}}</p>
+      </div>
+    </div>
+
+    {{sidebar_block}}
+  </div>
+
+  {{stamp_block}}
+</article>
